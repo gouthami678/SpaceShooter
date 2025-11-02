@@ -1,0 +1,31 @@
+# Ignore build folders
+/build/
+bin/
+out/
+
+# Ignore Visual Studio Code settings
+.vscode/
+
+# Ignore SFML DLLs or any binaries
+*.dll
+*.exe
+
+# Ignore object and intermediate files
+*.obj
+*.o
+*.pch
+*.pdb
+*.log
+
+# Ignore CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Ignore backup / temp files
+*.tmp
+*.bak
+*.old
+.DS_Store
+Thumbs.db
