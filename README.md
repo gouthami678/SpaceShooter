@@ -1,7 +1,7 @@
 # 🚀 Space Shooter Game (C++ & SFML)
 
 A simple yet exciting 2D **Space Shooter Game** built in **C++** using **SFML 2.6.1**.  
-This project demonstrates **object-oriented design**, **game loops**, **texture/sound management**, and **collision detection** — perfect for a C++ portfolio project.
+This project demonstrates **object-oriented design**, **game loops**, **texture/sound management**, and **collision detection**.
 
 ---
 
